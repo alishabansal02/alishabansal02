@@ -1,6 +1,6 @@
 # Hi, I'm Alisha Bansal 👋
 
-I'm a Python Data Analyst with a strong foundation in Mathematics, Statistics, and Business Intelligence. I enjoy transforming raw data into meaningful insights through data analysis, visualization, statistical modeling, and interactive dashboards.
+I'm a Data Analyst with a strong foundation in Mathematics, Statistics, and Business Intelligence. I enjoy transforming raw data into meaningful insights through data analysis, visualization, statistical modeling, and interactive dashboards.
 
 My portfolio focuses on end-to-end analytics projects, covering data cleaning, exploratory data analysis (EDA), statistical analysis, business reporting, and dashboard development using real-world datasets. Every project is designed to solve practical business problems and demonstrate a structured analytics workflow.
 
